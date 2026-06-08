@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #eaeded;
+}
+
+/* --- Header & Navbar --- */
+.header {
+    width: 100%;
+}
+
+.navbar {
+    height: 55px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+#logo-img {
+    height: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Common style for text blocks in navbar */
+.mobile, .none, .navbar > div:last-child {
+    cursor: pointer;
+    padding: 5px;
+    border: 1px solid transparent;
+}
+
+.mobile:hover, .none:hover, .navbar > div:last-child:hover {
+    border: 1px solid white;
+    border-radius: 2px;
+}
+
+#delivar {
+    font-size: 12px;
+    color: #cccccc;
+    margin-left: 15px;
+}
+
+.navbar span {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.fa-location-dot {
+    font-size: 14px;
+    margin-right: 3px;
+}
+
+.small {
+    font-size: 12px;
+    color: #cccccc;
+}
+
+/* --- Search Bar Container --- */
+.input-field {
+    display: flex;
+    flex: 1;
+    max-width: 700px;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 0 15px;
+}
+
+.input-field:focus-within {
+    box-shadow: 0 0 0 2px #f3a847;
+}
+
+#all {
+    background-color: #f3f3f3;
+    color: #555;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    border-right: 1px solid #ddd;
+    cursor: pointer;
+}
+
+#all:hover {
+    background-color: #dadada;
+}
+
+#input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0 10px;
+    font-size: 15px;
+}
+
+.fa-magnifying-glass {
+    background-color: #febd69;
+    color: #333;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.fa-magnifying-glass:hover {
+    background-color: #f3a847;
+}
+
+/* --- Info/Sub Bar --- */
+#info-bar {
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    font-size: 14px;
+}
+
+#info-bar span {
+    font-weight: bold;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+#info-bar ul {
+    display: flex;
+    list-style: none;
+    flex: 1;
+}
+
+#info-bar ul li {
+    margin-right: 15px;
+    cursor: pointer;
+    padding: 5px;
+    border: 1px solid transparent;
+}
+
+#info-bar ul li:hover {
+    border: 1px solid white;
+    border-radius: 2px;
+}
+
+#info-bar div {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- Hero/Main Image --- */
+#main {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+#hero-img {
+    width: 100%;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 70%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 70%, rgba(0,0,0,0) 100%);
+}
+
+/* --- Products Grid --- */
+#Products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    /* Negative margin to pull boxes up over the hero image gradient */
+    margin-top: -15%; 
+    position: relative;
+    z-index: 1;
+}
+
+.box {
+    background-color: white;
+    width: 23%;
+    min-width: 250px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 13px;
+}
+
+.box h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.box p {
+    color: #085967;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.box p:hover {
+    color: #02818c;
+}
+
+/* --- Footer --- */
+#footer {
+    background-color: #232f3e;
+    color: white;
+    margin-top: 40px;
+}
+
+#footer h3 {
+    background-color: #37475a;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 13px;
+}
+
+#footer h3 a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+}
+
+#footer h3:hover {
+    background-color: #485769;
+}
+
+.foot-text {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.foot-text ul {
+    list-style: none;
+}
+
+.foot-text span {
+    font-weight: bold;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.foot-text li {
+    color: #dddddd;
+    font-size: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.foot-text li:hover {
+    text-decoration: underline;
+}
+
+/* --- Responsive adjustment --- */
+@media (max-width: 900px) {
+    .box {
+        width: 45%;
+    }
+     .responsive {
+        display: none;
+     }
+    .mobile {
+        display: none;
+    }
+    
+}
+
+@media (max-width: 620px) {
+    .box {
+        width: 100%;
+    }
+     
+    .navbar {
+        padding: 0;
+    }
+
+      #logo-img {
+        height: 40px;
+      }
+
+    .none {
+        display: none; /* Hide Returns & Orders on small screens */
+    }
+   .info-li {
+    display: none;
+   }
+   .responsive2 {
+        display: none;
+     }
+    #all {
+        padding: 0 5px;
+    }
+    .fa-magnifying-glass {
+        width: 32px;
+    }
+    
+}
